@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JUJUTSU KAISEN: CURSED CLASH — MUGEN Pixel Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="arcade-shell">
+    <header id="top-bar">
+      <div class="brand">
+        <span class="badge">2D PIXEL FIGHTER</span>
+        <h1>JUJUTSU KAISEN: <em>CURSED CLASH</em></h1>
+      </div>
+      <div class="top-actions">
+        <button id="btn-moves" class="arcade-btn" title="Abrir Lista de Golpes (Tab)">GOLPES [TAB]</button>
+        <button id="btn-mute" class="arcade-btn" title="Som (M)">SOM: ON [M]</button>
+        <button id="btn-fullscreen" class="arcade-btn" title="Tela Cheia (F11)">TELA CHEIA</button>
+      </div>
+    </header>
+
+    <main id="stage-frame">
+      <canvas id="game" width="426" height="240"></canvas>
+      <div id="crt-overlay" aria-hidden="true"></div>
+    </main>
+
+    <footer id="controls-strip">
+      <div class="ctrl-group">
+        <strong>P1:</strong>
+        <span>Mover: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>
+        <span>Soco: <kbd>U</kbd></span>
+        <span>Chute: <kbd>I</kbd></span>
+        <span>Especial: <kbd>J</kbd> / <kbd>↓→+U</kbd></span>
+        <span>Forte/Cursed: <kbd>K</kbd></span>
+        <span>Dash: <kbd>L</kbd></span>
+        <span>Domínio/Super: <kbd>O</kbd> (ou <kbd>J+K</kbd>)</span>
+      </div>
+      <div class="ctrl-group">
+        <strong>P2:</strong>
+        <span>Mover: <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></span>
+        <span>Golpes: <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd> (Numpad)</span>
+        <span>Menu/Pausa: <kbd>ESC</kbd> / <kbd>ENTER</kbd></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="src/pixel.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/sprites.js"></script>
+  <script src="src/fighters.js"></script>
+  <script src="src/engine.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
